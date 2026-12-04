@@ -15,3 +15,5 @@ El informe documenta adyacencias OSPF, comunicación entre sedes, asignación DH
 - [Pruebas y recuperación](docs/verificacion.md)
 
 Fuente: *Evaluación integradora – Red Empresarial Andes S.A.*, pp. 3–42. La figura procede de la p. 5 y se retiró la anotación de acceso. El archivo editable de Packet Tracer no acompañó al informe.
+
+[Ver el trabajo en Engineering Portfolio](https://nicolasfontana-creator.github.io/engineering-portfolio/proyectos/red-empresarial/)

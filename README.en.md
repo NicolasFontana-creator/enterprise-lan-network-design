@@ -15,3 +15,5 @@ The report documents OSPF adjacencies, inter-site connectivity, DHCP leases and 
 - [Verification and recovery (Spanish)](docs/verificacion.md)
 
 Source: *Evaluación integradora – Red Empresarial Andes S.A.*, pp. 3–42. The topology on p. 5 was edited to remove access details. The original Packet Tracer file was unavailable.
+
+[View the project in Engineering Portfolio](https://nicolasfontana-creator.github.io/engineering-portfolio/en/projects/enterprise-lan/)
